@@ -22,7 +22,8 @@ void main() {
     stdout.write('Pilih [1-5]: ');
     final pilih = stdin.readLineSync()?.trim();
     if (pilih == '5') {
-      print('Bye!');
+      print('Terima kasih sudah menggunakan kalkulator 😊');
+      print('Sampai jumpa lagi!');
       return;
     }
     final a = _readNumber('Masukkan angka pertama');
@@ -30,6 +31,15 @@ void main() {
     switch (pilih) {
       case '1':
         print('Hasil: ${a + b}');
+        break;
+      case '2':
+        print('Hasil: ${a - b}');
+        break;
+      case '3':
+        print('Hasil: ${a * b}');
+        break;
+      case '4':
+        print('Hasil: ${a / b}');
         break;
       default:
         print('Pilihan tidak dikenal.');
